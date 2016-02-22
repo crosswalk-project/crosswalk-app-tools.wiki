@@ -49,6 +49,7 @@ module.exports = XWalkExtensionHooks;
 ### Conventions and rules about packaging an extension hooks.
 * Each extension folder item specified in the "xwalk_extensions" key of the manifest.json file, can have no more than one hooks script.
 * The name of the hooks script must be "XWalkExtensionHooks.js"
+
 ### A sample Web App using extension hooks.
 * The content of the sample app
 ```
